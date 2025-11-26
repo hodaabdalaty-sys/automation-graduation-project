@@ -1,0 +1,5 @@
+{
+  "UserName": "standard_user",
+  "Password": "secret_sauce",
+  "expected url": "https://www.saucedemo.com/inventory.html"
+}
